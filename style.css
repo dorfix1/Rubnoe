@@ -1,0 +1,24 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#cfd8d4;font:15px/1.35 system-ui,sans-serif;touch-action:none;overscroll-behavior:none}
+#c{position:fixed;inset:0;width:100%;height:100%}
+#danger{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;box-shadow:inset 0 0 120px 40px #a00}
+#look{position:fixed;top:0;right:0;bottom:0;width:55%}
+#obj{position:fixed;top:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.5);padding:5px 12px;border-radius:10px;pointer-events:none;font-size:13px;text-align:center;max-width:55%}
+#sub{position:fixed;left:26%;right:30%;bottom:14px;background:rgba(0,0,0,.65);padding:8px 12px;border-radius:10px;display:none;pointer-events:none;font-size:14px}
+#choices{position:fixed;left:30%;right:30%;top:30%;display:flex;flex-direction:column;gap:8px;z-index:6}
+#choices button,.q,.big{background:#16322a;color:#dfe;border:2px solid #6c9;border-radius:12px;padding:10px 14px;font-size:15px}
+.q.sel{background:#2a7a5a}
+#stick{position:fixed;left:calc(28px + env(safe-area-inset-left));bottom:calc(28px + env(safe-area-inset-bottom));width:120px;height:120px;border-radius:50%;border:2px solid #6c9;background:rgba(10,30,25,.35);z-index:5}
+#knob{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:rgba(120,230,180,.5)}
+.btn{position:fixed;border-radius:50%;border:2px solid #6c9;background:rgba(10,30,25,.55);color:#dfe;font-size:13px;z-index:5;padding:0}
+.btn.on{background:#2a7a5a}.btn.dis{opacity:.35}
+#bUse{right:calc(24px + env(safe-area-inset-right));bottom:calc(120px + env(safe-area-inset-bottom));width:78px;height:78px}
+#bRun{right:calc(122px + env(safe-area-inset-right));bottom:calc(60px + env(safe-area-inset-bottom));width:64px;height:64px}
+#bCrouch{right:calc(28px + env(safe-area-inset-right));bottom:calc(28px + env(safe-area-inset-bottom));width:64px;height:64px}
+#bRadio{right:calc(14px + env(safe-area-inset-right));top:10px;width:56px;height:56px;font-size:24px}
+.pulse{animation:p 1s infinite}@keyframes p{50%{box-shadow:0 0 18px 4px #fd4}}
+.screen{position:fixed;inset:0;background:rgba(0,0,0,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;z-index:10}
+.screen h1{margin:0;font-size:34px;letter-spacing:4px;color:#8fd9b8}
+.row{display:flex;gap:8px}.hidden{display:none!important}
+#rot{display:none;z-index:20;font-size:20px}
+@media (orientation:portrait){#rot{display:flex}}
